@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; background: #f0f0f0; }
+    #todo-form { margin-bottom: 20px; }
+    input[type="text"] { padding: 10px; width: 250px; }
+    button { padding: 10px 15px; margin-left: 5px; }
+    ul { list-style: none; padding: 0; }
+    li { background: white; margin-bottom: 5px; padding: 10px; display: flex; align-items: center; justify-content: space-between; border-radius: 5px; }
+    li.completed span { text-decoration: line-through; color: gray; }
+    .actions button { margin-left: 5px; }
+  </style>
+</head>
+<body>
+  <h1>Todo App</h1>
+
+  <div id="todo-app">
+    <div id="todo-form">
+      <input type="text" id="todo-input" placeholder="Enter new todo">
+      <button id="add-btn">Add</button>
+    </div>
+    <ul id="todo-list"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
